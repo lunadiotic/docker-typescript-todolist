@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Todo List App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>✓ My Todo List</h1>
+      <p class="subtitle">Stay organized and track your tasks</p>
+    </header>
+
+    <div class="input-section">
+      <input
+        type="text"
+        id="todoTitle"
+        placeholder="What needs to be done?"
+        class="todo-input"
+      >
+      <input
+        type="text"
+        id="todoDescription"
+        placeholder="Add a description (optional)"
+        class="todo-description"
+      >
+      <button onclick="addTodoHandler()" class="add-btn">Add Todo</button>
+    </div>
+
+    <div class="filter-section">
+      <button class="filter-btn active" onclick="filterTodos('all')">All</button>
+      <button class="filter-btn" onclick="filterTodos('active')">Active</button>
+      <button class="filter-btn" onclick="filterTodos('completed')">Completed</button>
+    </div>
+
+    <div id="todoList" class="todo-list">
+      <p class="loading">Loading todos...</p>
+    </div>
+
+    <footer>
+      <p id="todoCount">0 tasks</p>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
